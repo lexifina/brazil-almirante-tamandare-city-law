@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-almirante-tamandare-city-law",
+ "host": "sapl.almirantetamandare.pr.leg.br",
+ "city": "Almirante Tamandaré",
+ "uf": "PR",
+ "code": "BR-PR-ALMIRANTE-TAMANDARE",
+ "slug": "brazil-almirante-tamandare-city",
+ "tz": "America/Sao_Paulo",
+ "email_domain": "almirantetamandare.pr.leg.br",
+ "laws": true
+}
