@@ -1,0 +1,548 @@
+{
+ "country": {
+  "code": "BR-PR-ALMIRANTE-TAMANDARE",
+  "name": "Almirante Tamandaré",
+  "slug": "brazil-almirante-tamandare-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Almirante Tamandaré (SAPL)",
+   "email": "sapl@almirantetamandare.pr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Almirante Tamandaré, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.almirantetamandare.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Almirante Tamandaré, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Almirante Tamandaré, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.almirantetamandare.pr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "8 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2015-01832": {
+   "label": "Lei nº 1.832, de 9 de abril de 2015",
+   "title": "DÁ DENOMINAÇÃO DE LOGRADOURO PÚBLICO QUE ESPECIFICA",
+   "kind": "law",
+   "enacted": "2015-04-09",
+   "published": "2015-04-15",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/24",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-01829": {
+   "label": "Lei nº 1.829, de 27 de março de 2015",
+   "title": "DÁ DENOMINAÇÃO DE LOGRADOURO PÚBLICO QUE ESPECIFICA",
+   "kind": "law",
+   "enacted": "2015-03-27",
+   "published": "2015-04-07",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/22",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-01828": {
+   "label": "Lei nº 1.828, de 27 de março de 2015",
+   "title": "DISPÕE SOBRE A CONSTITUIÇÃO DO SERVIÇO DE INSPEÇÃO MUNICIPAL &#8211; SIM E OS PROCEDIMENTOS DE INSPEÇÃO SANITÁRIA DE ESTABELECIMENTOS QUE PRODUZAM BEBIDAS E ALIMENTOS DE CONSUMO HUMANO DE ORIGEM ANIMAL E VEGETAL NO MUNICÍPIO DE ALMIRANTE TAMANDARÉ",
+   "kind": "law",
+   "enacted": "2015-03-27",
+   "published": "2015-04-07",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/16",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-01827": {
+   "label": "Lei nº 1.827, de 27 de março de 2015",
+   "title": "&#8220;ABRE CRÉDITO ADICIONAL ESPECIAL E DÁ OUTRAS PROVIDÊNCIAS&#8221;",
+   "kind": "law",
+   "enacted": "2015-03-27",
+   "published": "2015-04-07",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/15",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-01826": {
+   "label": "Lei nº 1.826, de 27 de março de 2015",
+   "title": "AUTORIZA O EXECUTIVO MUNICIPAL CELEBRAR CONVÊNIO COM A ASSOCIAÇÃO AMBIENTAL DE CATADORES RECICLAR E LIMPAR, E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2015-03-27",
+   "published": "2015-04-07",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/14",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-01824": {
+   "label": "Lei nº 1.824, de 13 de fevereiro de 2015",
+   "title": "&#8220;AUTORIZA O CHEFE DO PODER EXECUTIVO MUNICIPAL A CEDER EM COMODATO ÁREA DE TERRENO QUE ESPECIFICA, PARA ASSOCIAÇÃO CULTURAL RELIGIOSA, ILE ASE D&#8217;OSUN KESI OLOMIN, E DÁ OUTRAS PROVIDÊNCIAS.&#8221;",
+   "kind": "law",
+   "enacted": "2015-02-13",
+   "published": "2015-02-16",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/11",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-01823": {
+   "label": "Lei nº 1.823, de 5 de fevereiro de 2015",
+   "title": "&#8220;ALTERA DISPOSITIVOS DA LEI MUNICIPAL N.º 1.652 DE 11 DE JANEIRO DE 2013 E DÁ OUTRAS PROVIDÊNCIAS.&#8221;",
+   "kind": "law",
+   "enacted": "2015-02-05",
+   "published": "2015-02-06",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/8",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-01816": {
+   "label": "Lei nº 1.816, de 9 de dezembro de 2014",
+   "title": "&#8220;DECLARA DE UTILIDADE PÚBLICA O CENTRO ESPÍRITA BENEFICENTE UNIÃO DO VEGETAL NÚCLEO COROA DIVINA&#8221;.",
+   "kind": "law",
+   "enacted": "2014-12-09",
+   "published": "2014-12-12",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/2",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2015-01832",
+   "short": "Lei 1832/2015",
+   "title": "Lei nº 1.832, de 9 de abril de 2015",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/24",
+   "first_law": "lei-2015-01832",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-04-15",
+     "source_url": "https://sapl.almirantetamandare.pr.leg.br/media/sapl/public/normajuridica/2015/24/24_texto_integral.pdf",
+     "sha256": "d49598940530d59f8417ba01f65dbcde1bd38628d10147f7c676bdd08c5ecac0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 1832/2015 \"Dá denominação a logradouro público que especifica\".\nA CÂMARA MUNICIPAL DE ALMIRANTE TAMANDARÉ, Estado do Paraná, aprovou e eu, PREFEITO MUNICIPAL, no uso das prerrogativas legais, e de conformidade com o que dispõe o Art. 69, inciso XXII, da Lei Orgânica do Município, SANCIONO a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA MILTON LEGAL, em homenagem ao Senhor Milton Galdino, o trecho com início na Rua Arlindo Antônio Barbosa e término no Centro Estadual de Educação Profissional Theodoro De Bona, Jardim Humaita, Grécia, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação, revogando se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL, NO PALÁCIO ALMIRANTE TAMANDARÉ, em 09 de abril de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.832, de 9 de abril de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-01829",
+   "short": "Lei 1829/2015",
+   "title": "Lei nº 1.829, de 27 de março de 2015",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/22",
+   "first_law": "lei-2015-01829",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-04-07",
+     "source_url": "https://sapl.almirantetamandare.pr.leg.br/media/sapl/public/normajuridica/2015/22/22_texto_integral.pdf",
+     "sha256": "0e4de6e7200bb2c445913ffe034c0867ecbf11643f35cecfc64bb689e692879b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 1829/2015 \"Dá denominação a logradouro público que especifica\".\nA CÂMARA MUNICIPAL DE ALMIRANTE TAMANDARÉ, Estado do Paraná, aprovou e eu, PREFEITO MUNICIPAL, no uso das prerrogativas legais, e de conformidade com o que dispõe o Art. 69, inciso XXII, da Lei Orgânica do Município, SANCIONO a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA RAUL MACHADO DA SILVA, o atual Acesso dos Camargo, trecho com início na Antônio Stocchero e término nas terras da família Chimelli, Bairro Tranqueira, Jardim Campo Grande, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação, revogando se as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL, NO PALÁCIO ALMIRANTE TAMANDARÉ, em 27 de março de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.829, de 27 de março de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-01828",
+   "short": "Lei 1828/2015",
+   "title": "Lei nº 1.828, de 27 de março de 2015",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/16",
+   "first_law": "lei-2015-01828",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-04-07",
+     "source_url": "https://sapl.almirantetamandare.pr.leg.br/media/sapl/public/normajuridica/2015/16/16_texto_integral.pdf",
+     "sha256": "7c8448838ec25e835c5861d4b0d7067bac2989c4ff4f7d27818357224cd185eb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI ORDINÁRIA Nº 1.828 DE 27 DE MARÇO DE 2015 \"Dispõe sobre a constituição do Serviço de Inspeção Municipal - SIM e os procedimentos de inspeção sanitária de estabelecimentos que produzam bebidas e alimentos de consumo humano de origem animal e vegetal no Município de Almirante Tamandaré.\"\nA Câmara Municipal de Almirante Tamandaré, Estado do Paraná, aprovou e EU, PREFEITO MUNICIPAL DE ALMIRANTE TAMANDARÉ, no uso das prerrogativas legais e de acordo com as disposições do artigo 69, IV da Lei Orgânica deste Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei fixa normas de inspeção e de fiscalização sanitária, no Município de Almirante Tamandaré, para a industrialização, para o beneficiamento e para a comercialização de bebidas e alimentos de consumo humano de origem animal e vegetal, cria o Serviço de Inspeção Municipal - SIM.\nParágrafo Único A pessoa jurídica devidamente registrada no SIM receberá um SELO de qualidade que atestará a observância à legislação pertinente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A inspeção sanitária das bebidas e alimentos de consumo humano de origem animal e vegetal referese ao processo sistemático de acompanhamento, avaliação e controle sanitário, compreendido da matériaprima 2 até a elaboração do produto final e será de responsabilidade da Secretaria de Agricultura do Município de Almirante Tamandaré.\n§ 1º A presença do inspetor nos estabelecimentos é obrigatória no momento de abate de animais, quando se tratar de abatedouro, para a inspeção ante e pós morten dos animais e das carcaças.\n§ 2º Não será necessária a presença permanente do inspetor nos estabelecimentos, sendo que a inspeção se dará através de visitas rotineiras ou eventuais dos inspetores, exceto nos momentos de abate de animais, previsto no parágrafo primeiro deste mesmo artigo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A inspeção sanitária se dará:\nI nos estabelecimentos que recebem animais, matériasprimas, produtos, subprodutos e seus derivados, de origem animal e vegetal para beneficiamento ou industrialização, com o objetivo de obtenção de bebidas e alimentos de consumo humano, excluídos restaurantes, padarias, pizzarias, bares e similares; II nas propriedades rurais fornecedoras de matériasprimas de origem animal e vegetal, em caráter complementar e com a parceria da defesa sanitária animal e vegetal, para identificar as causas de problemas sanitários apurados na matériaprima e/ou nos produtos no estabelecimento industrial.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Secretaria de Agricultura do Município de Almirante Tamandaré estabelecerá parceria e cooperação técnica com municípios, o Estado do Paraná e a União além de participar de consórcio de municípios para facilitar o desenvolvimento de atividades relativas à inspeção sanitária, em consonância ao Suasa.\n§ 1º Caberá ao Serviço de Inspeção do Município de Almirante Tamandaré a responsabilidade das atividades de inspeção sanitária.\n§ 2º Após a adesão do SIM ao Suasa, os produtos inspecionados poderão ser comercializados em todo o território nacional.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A fiscalização sanitária referese ao controle sanitário das bebidas e produtos alimentícios de origem animal e vegetal após a etapa de elaboração, compreendido na armazenagem, no transporte, na distribuição e na comercialização até o consumo final e será de responsabilidade da Secretaria da Saúde, incluídos restaurantes, padarias, pizzarias, bares e similares e se dará em consonância ao estabelecido na Lei nº 8.080/1990.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Todas as ações da inspeção e da fiscalização sanitária serão executadas visando um processo de educação sanitária.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A inspeção e a fiscalização sanitária serão desenvolvidas em sintonia, evitandose superposições, paralelismos e duplicidade de inspeção e fiscalização sanitária.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Fica instituído o Conselho Municipal de Inspeção Sanitária, composto por 6 (seis) membros, sendo 1 (um) representante da Secretaria Municipal de Agricultura e 1 (um) representante da Secretaria Municipal de Saúde, 1 (um) representante da Secretaria Estadual de Agricultura e 1(um) representante da Secretaria Estadual de Saúde, 1(um) representante dos agricultores e 1(um) representante dos consumidores, conforme indicação do respectivo órgão e nomeados pelo Chefe do Executivo.\nParágrafo Único Compete ao Conselho Municipal de Inspeção Sanitária aconselhar, sugerir, debater sobre assuntos ligados a execução dos serviços de inspeção e de fiscalização sanitária e auxiliar na criação de regulamentos, normas, portarias e outros.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Será criado um sistema único de informações sobre todo o trabalho e procedimentos de inspeção e de fiscalização sanitária.\nParágrafo único Serão de responsabilidade da Secretaria de Agricultura e da Saúde a alimentação e manutenção do sistema único de informações sobre a inspeção e a fiscalização sanitária do respectivo município.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 Para obter o registro no serviço de inspeção o estabelecimento deverá apresentar o pedido instruído pelos seguintes documentos:\nI requerimento simples dirigido ao responsável pelo serviço de inspeção, indicando a adoção de Boas Práticas de Fabricação; II CNPJ ou a inscrição do produtor rural na Secretaria da Fazenda Estadual; III planta baixa ou croquis das instalações, com layout dos equipamentos e memorial descritivo simples e sucinto da obra, com destaque para a fonte e a forma de abastecimento de água, sistema de escoamento e de tratamento do esgoto e resíduos industriais e proteção empregada contra insetos; IV memorial descritivo simplificado dos procedimentos e padrão de higiene a serem adotados; V descrição dos dizeres de rotulagem para cada produto; VI boletim oficial de exame da água de abastecimento, caso não disponha de água tratada, cujas características devem se enquadrar nos padrões microbiológicos e químicos oficiais;\nParágrafo único é vedada a limitação de acesso ao registro sanitário e à comercialização das bebidas e alimentos de consumo humano de origem animal e vegetal em função do caráter estrutural, incluindo escalas das construções, instalações, máquinas e equipamentos, desde que asseguradas a higiene, sanidade e inocuidade das bebidas e alimentos de consumo humano.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 O estabelecimento pode trabalhar com mais de um tipo de atividade, devendo, para isso, prever os equipamentos de acordo com a necessidade para tal e, no caso de empregar a mesma linha de processamento, deverá ser concluída uma atividade para depois iniciar a outra.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 A embalagem das bebidas e alimentos de consumo humano de origem animal e vegetal deverá obedecer às condições de higiene necessárias à boa conservação do produto, sem colocar em risco a saúde do consumidor, obedecendo às normas estipuladas em legislação pertinente.\nParágrafo Único Quando a granel, os produtos serão expostos ao consumo acompanhados de folhetos ou cartazes de forma bem visível, contendo informações previstas no caput deste artigo.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 Os produtos deverão ser transportados e armazenados em condições adequadas para a preservação de sua sanidade e inocuidade. 6\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 A matériaprima, os animais, os produtos, os subprodutos e os insumos deverão seguir padrões de sanidade definidos em regulamento e portarias específicas.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 Os recursos financeiros necessários à implementação da presente Lei e do Serviço de Inspeção Municipal serão fornecidos pelas verbas alocadas na Secretaria Municipal de Agricultura, constantes no Orçamento do Município.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16 Os casos omissos serão submetidos à apreciação do Conselho de Inspeção Sanitária.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17 O Poder Executivo regulamentará esta lei no prazo de noventa dias a contar da data de sua publicação.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18 Esta lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL, NO PALÁCIO ALMIRANTE TAMANDARÉ, em 27 de março de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.828, de 27 de março de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-01827",
+   "short": "Lei 1827/2015",
+   "title": "Lei nº 1.827, de 27 de março de 2015",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/15",
+   "first_law": "lei-2015-01827",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-04-07",
+     "source_url": "https://sapl.almirantetamandare.pr.leg.br/media/sapl/public/normajuridica/2015/15/15_texto_integral.pdf",
+     "sha256": "8b0007d31fd4f2e29224c63fb738881771393f747835ebee5905a169949c7a63",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI ORDINÁRIA Nº 1.827 DE 27 DE MARÇO DE 2015 \"Abre Crédito Adicional Especial e dá outras providências\" A Câmara Municipal de Almirante Tamandaré, Estado do Paraná, aprovou e EU, PREFEITO MUNICIPAL DE ALMIRANTE TAMANDARÉ, no uso das prerrogativas legais e de acordo com as disposições do artigo 69, IV da Lei Orgânica deste Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Executivo Municipal a abrir Crédito Adicional Especial ao orçamento vigente no valor de R$ 77.500,00 (setenta e sete mil e quinhentos reais), na forma a seguir demonstrada:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para a cobertura da despesa decorrente da abertura do Crédito Adicional Especial aberto no artigo anterior, fica indicado como recurso a anulação de dotação orçamentária de acordo com o inciso III, do parágrafo 1º, do artigo 43, da Lei Federal nº 4.320/64, no valor de R$ 77.500,00 (setenta e sete mil e quinhentos reais), na forma a seguir demonstrada:\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O crédito adicional referido nesta Lei referese à cobertura das despesas para a manutenção do Conselho Municipal de Saúde de Almirante Tamandaré.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL, NO PALÁCIO ALMIRANTE TAMANDARÉ, em 27 de março de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.827, de 27 de março de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-01826",
+   "short": "Lei 1826/2015",
+   "title": "Lei nº 1.826, de 27 de março de 2015",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/14",
+   "first_law": "lei-2015-01826",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-04-07",
+     "source_url": "https://sapl.almirantetamandare.pr.leg.br/media/sapl/public/normajuridica/2015/14/14_texto_integral.pdf",
+     "sha256": "1225bcdd651e192b95af4055868c6bea916ea570574cb02cc8d369d9c0e3a6d2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI ORDINÁRIA N.º 1.826 DE 27 DE MARÇO DE 2015 \"Autoriza o Executivo Municipal celebrar Convênio com a Associação Ambiental de Catadores Reciclar e Limpar, e dá outras providências\".\nA Câmara Municipal de Almirante Tamandaré, Estado do Paraná, aprovou e EU, PREFEITO MUNICIPAL DE ALMIRANTE TAMANDARÉ, no uso das prerrogativas legais e de acordo com as disposições do artigo 69, IV da Lei Orgânica deste Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a firmar convênio com a entidade Associação Ambiental de Catadores Reciclar e Limpar, inscrita no CNPJ sob nº 11.533.580/000107, com sede à Rua Antonio Johnson, 96, Bairro Parque São Jorge, Município de Almirante Tamandaré, através da Secretaria Municipal de Agricultura Meio Ambiente e Abastecimento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para o cumprimento das metas estipuladas no Instrumento de Convênio, poderão ser repassados, pelo período de 24 (vinte e quatro meses), até os seguintes valores:\nI - R$ 36.000,00 (trinta e seis mil reais): referente aos alugueres de barracão particular, celebrado entre a Associação Ambiental de Catadores Reciclar e terceiro, desde que o imóvel atenda às necessidades da Associação e cuja instalação e localização condicionem a sua escolha, devendo o preço ser compatível com o valor de mercado.\nII - R$ 9.600,00 (nove mil e seiscentos reais): referente à ajuda de custo para o pagamento de energia elétrica, água e telefonia do barracão onde esteja instalada a sede e desenvolvidas as atividades da Associação Ambiental Reciclar e Limpar.\n§ 1º. Para o cumprimento do disposto no inciso I deste artigo, a Associação Reciclar e Limpar deverá celebrar contrato de locação, condicionado à comprovação de preço compatível com o valor de mercado, além dos demais requisitos do art.24, inciso X da Lei Federal n.º 8.666 de 21.06.1993.\n§ 2º. O valor referido no parágrafo segundo deste artigo, é estipulado como valor máximo, devendo os repasses serem feitos conforme o gasto mensal, somandose os gastos com energia elétrica, água e telefonia.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes do presente convênio, para o exercício financeiro de 2015 e 2016, correrão por conta do orçamento vigente, ficando o Poder Executivo autorizado a abrir Crédito Adicional Especial no valor de R$ 45.600,00 (quarenta e cinco mil e seiscentos reais), na forma a seguir demonstrada:\nParágrafo único. Para a cobertura da despesa decorrente da abertura do Crédito Especial aberto caput deste artigo, fica indicado como recurso, o cancelamento de dotação de acordo com o inciso III, do § 1º, do artigo 43, da Lei Federal nº 4.320/64, no valor de R$ 45.600,00 (quarenta e cinco mil e seiscentos reais), na forma a seguir demonstrada:\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Cumpridas as metas estipuladas no Termo de Convênio e obedecidas às exigências legais, fica o Município de Almirante Tamandaré, autorizado a renovar para sucessivos exercícios financeiros o convênio previsto nesta Lei.\nParágrafo único. No caso de renovações previstas no caput deste artigo, as despesas correrão por conta de dotação orçamentária própria, duplicandose o valor previsto no art. 3º desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL, NO PALÁCIO ALMIRANTE TAMANDARÉ, em 27 de março de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.826, de 27 de março de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-01824",
+   "short": "Lei 1824/2015",
+   "title": "Lei nº 1.824, de 13 de fevereiro de 2015",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/11",
+   "first_law": "lei-2015-01824",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-02-16",
+     "source_url": "https://sapl.almirantetamandare.pr.leg.br/media/sapl/public/normajuridica/2015/11/11_texto_integral.pdf",
+     "sha256": "0dbfbcfded2e483ed3fc9d12d70d3b7d40c3937957beef3b8a031b67daa3b4e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI ORDINÁRIA N° 1.824 DE 13 DE FEVEREIRO DE 2015 \"Autoriza o Chefe do Poder Executivo Municipal a ceder em comodato área de terreno que especifica, para ASSOCIAÇÃO CULTURAL RELIGIOSA, ILE ASE D'OSUN KESI OLOMIN, e dá outras providências.\"\nA Câmara Municipal de Almirante Tamandaré, Estado do Paraná, aprovou e EU, PREFEITO MUNICIPAL DE ALMIRANTE TAMANDARÉ, no uso das prerrogativas legais e de acordo com as disposições do artigo 69, IV da Lei Orgânica deste Município, SANCIONO a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Chefe do Poder Executivo do Município de Almirante Tamandaré, Estado do Paraná, autorizado a EMPRESTAR à instituição sem fins lucrativos, denominada ASSOCIAÇÃO CULTURAL RELIGIOSA, ILE ASE D'OSUN KESI OLOMIN, inscrita no CNPJ(MF) sob nº 21.683.887/000130, com endereço na Rua Desembargador Antonio de Paula, 2981, Curitiba, Paraná, com Estatuto Social registrado no 4º ofício de registros de títulos e documentos e registro civil de pessoa Jurídica de CuritibaPR sob nº 593037, o seguinte bem infungível e inconsumível:\nImóvel constituído pelo lote de terreno urbano sob nº 05 (cinco), da quadra 04, da Planta Jardim Suécia, deste Município e Comarca, com as características e confrontações constantes da matrícula nº 5.265, do Cartório de Registro de Imóveis da Comarca de Almirante Tamandaré.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O imóvel referido no artigo 1º destinarseá à instalação de benfeitoria onde a COMODATÁRIA desenvolverá atividades voltadas para fins espirituais, culturais e projetos sociais de atendimento à comunidade carente de diversas localidades do Município, conforme TERMO DE COMODATO celebrado entre as partes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O presente EMPRÉSTIMO é realizado a título gratuito, pelo prazo de 30 (trinta) anos, prorrogável por mais 30 (trinta), obrigando se, apenas, o COMODATÁRIO a realizar a destinação especificada e dotar o imóvel da estrutura necessária para o fim descrito.\nParágrafo Único: Á comodatária deverá estar em pleno funcionamento no imóvel previsto no art. 1º desta Lei, no prazo Maximo de 2 (dois) anos, a partir da sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art.4º",
+       "kind": "article",
+       "text": "Art.4º Ocorrerá o término do COMODATO nos seguintes casos:\nI - Emprego de destinação diversa daquela prevista no art. 2º da presente Lei por parte do COMODATÁRIO;\nII - Pelo decurso do prazo previsto no art. 3º desta Lei.\nIII - Em caso de transferência do COMODATO.\nIV - Descumprimento do prazo previsto no art.3º parágrafo único, desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ocorrendo o término do COMODATO, em qualquer uma das formas previstas nesta Lei, o imóvel descrito no art. 1º desta Lei e as benfeitorias nele realizadas reverterão para o COMODANTE, independentemente de qualquer espécie de indenização.\n"
+      },
+      "art-0006": {
+       "label": "Art.6º",
+       "kind": "article",
+       "text": "Art.6º A cessionária não poderá transferir, locar, emprestar ou subarrendar o imóvel descrito no artigo 1º desta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As obrigações do COMODANTE e do COMODATÁRIO, a forma de comprovação da atividade descrita no artigo 2º desta Lei, as disposições desta Lei e demais normatizações inerentes ao EMPRÉSTIMO de coisa infungível, serão previstos no TERMO DE COMODATO.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta lei entra em vigor na data de sua publicação.\nGABINETE DO PREFEITO MUNICIPAL NO PALÁCIO ALMIRANTE TAMANDARÉ, em 13 de fevereiro de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.824, de 13 de fevereiro de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-01823",
+   "short": "Lei 1823/2015",
+   "title": "Lei nº 1.823, de 5 de fevereiro de 2015",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/8",
+   "first_law": "lei-2015-01823",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-02-06",
+     "source_url": "https://sapl.almirantetamandare.pr.leg.br/media/sapl/public/normajuridica/2015/8/8_texto_integral.pdf",
+     "sha256": "299b2d5f3aadfd11dd23bc20ee0594d2d862d9c3a2469f9eae216c3fcc937529",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI ORDINÁRIA Nº 1.823 DE 05 DE FEVEREIRO DE 2015 \"Altera dispositivos da Lei Municipal n.º 1.652 de 11 de janeiro de 2013 e dá outras providências.\"\nA Câmara Municipal de Almirante Tamandaré, Estado do Paraná, aprovou e EU, PREFEITO MUNICIPAL DE ALMIRANTE TAMANDARÉ, no uso das prerrogativas legais e de acordo com as disposições do artigo 69, IV da Lei Orgânica deste Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° O art. 10, inciso I, alínea \"e\" da Lei n.º 1.652 de 11 de janeiro de 2013, passa a ter a seguinte redação:\n(...)\ne) Assessor de relações públicas, políticas e sociais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A alínea \"b\" do art. 15 da Lei n.º 1.652 de 11 de janeiro de 2013, passa a ter a seguinte redação:\n(...)\nb) organização de cerimonial em eventos;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Ao disposto no Capítulo I da Lei n.º 1.652 de 11 de janeiro de 2013 ficam inseridos, a Seção VI e o art. 18A, com as seguintes redações:\n"
+      },
+      "art-0018-a": {
+       "label": "Art. 18A",
+       "kind": "article",
+       "text": "## SEÇÃO VI DO ASSESSOR DE RELAÇÕES PÚBLICAS, POLÍTICAS E SOCIAIS\nArt. 18A - Ao Assessor de Relações Públicas, Políticas e Sociais, vinculado diretamente ao Prefeito Municipal e equiparado a secretário municipal, compete as seguintes atribuições:\na) assessorar o prefeito, procedendo às visitas in loco para que, por meio do diálogo com lideranças e organizações, viabilizar um canal direto entre a Prefeitura e o cidadão, objetivando a criação de políticas ou ações públicas de atendimento ao Cidadão, voltadas para a melhoria da qualidade dos serviços Públicos;\nb) assessorar o prefeito no acompanhamento das ações das demais secretarias visando à manutenção da sincronia com o plano de governo municipal;\nc) assessorar o prefeito informandolhe a ocorrência de potenciais ou efetivos problemas que exijam o enfrentamento por parte da Administração Pública;\nArt. 4° O disposto no Anexo I da Lei n.º 1.652 de 11 de janeiro de 2013, passa a ter a seguinte redação:\nArt. 5° Esta Lei entra em vigor na data de sua publicação, revogando se as disposições em contrario.\nGABINETE DO PREFEITO MUNICIPAL, NO PALÁCIO ALMIRANTE TAMANDARÉ, em 05 de fevereiro de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.823, de 5 de fevereiro de 2015; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-01816",
+   "short": "Lei 1816/2014",
+   "title": "Lei nº 1.816, de 9 de dezembro de 2014",
+   "url": "https://sapl.almirantetamandare.pr.leg.br/norma/2",
+   "first_law": "lei-2014-01816",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-12-12",
+     "source_url": "https://sapl.almirantetamandare.pr.leg.br/media/sapl/public/normajuridica/2014/2/2_texto_integral.pdf",
+     "sha256": "1d6275173cbe5b632ad6a828d8c53b51cef6799f1942f37c1c1578ae17d3645b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1.816 DE 09 DE DEZEMBRO DE 2014 \"SÚMULA: \"DECLARA DE UTILIDADE PÚBLICA O CENTRO ESPÍRITA BENEFICENTE UNIÃO DO VEGETAL NÙCLEO COROA DIVÌNA\"\".\nA Câmara Municipal de Almirante Tamandaré, Estado do Paraná, aprovou e EU, PREFEITO MUNICIPAL DE ALMIRANTE TAMANDARÉ, no uso das prerrogativas legais e de acordo com as disposições do artigo 69, IV da Lei Orgânica deste Município, SANCIONO a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica declarado de Utilidade Pública o Centro Espírita Beneficente União do Vegetal Núcleo Coroa Divina, CNPJ 02.241.824.0001/28, localizada na Rua Leopoldo Pupia, nº 09, Bairro Juruqui, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Entidade deverá apresentar, até 30 (trinta) de abril de cada ano, ao órgão competente da Prefeitura Municipal de Almirante Tamandaré, relatório circunstanciado dos serviços prestados à coletividade no ano precedente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Cessarão os efeitos da DECLARAÇÃO DE UTILIDADE PÚBLICA MUNICIPAL, se a entidade:\nI - Deixar de cumprir por três anos consecutivos a exigência do artigo anterior;\nII - Substituir os fins estatutários ou negarse a prestar serviços nestes compreendidos;\nIII - Alterar sua denominação e, dentro de 90 (noventa) dias, contados da averbação no registro público, não der Ciência a Câmara Municipal de Almirante Tamandaré.\n"
+      },
+      "art-0004": {
+       "label": "Art.4º",
+       "kind": "article",
+       "text": "Art.4º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nGABINETE DO PREFEITO MUNICIPAL, NO PALÁCIO ALMIRANTE TAMANDARÉ, em 09 de dezembro de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.816, de 9 de dezembro de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
