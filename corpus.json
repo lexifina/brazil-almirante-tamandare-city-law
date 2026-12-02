@@ -1,0 +1,21 @@
+{
+ "corpus": "br/parana/almirante-tamandare/acts",
+ "path": "brazil/parana/almirante-tamandare/acts",
+ "acts": 75,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Almirante Tamandaré (SAPL)",
+ "name": "Almirante Tamandaré",
+ "code": "BR-PR-ALMIRANTE-TAMANDARE",
+ "language": "pt",
+ "coverage": "75 acts, 75 dated versions from 2013-07-12 to 2017-01-04; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2013-07-12",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Câmara Municipal de Almirante Tamandaré (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
